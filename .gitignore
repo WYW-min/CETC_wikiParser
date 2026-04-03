@@ -1,0 +1,35 @@
+# Python cache / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Local environment / secrets
+.env
+.env.*
+config.toml
+config.local.toml
+*.local.toml
+
+# Generated parser outputs
+logs/
+drafts/logs/
+data/parsed/
+*.log
+*.pid
+
+# Notebook / editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
